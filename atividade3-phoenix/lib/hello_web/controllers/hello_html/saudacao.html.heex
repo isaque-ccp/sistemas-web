@@ -1,0 +1,12 @@
+<div class="saudacao-page">
+  <div class="saudacao-card">
+    <span class="saudacao-lang"><%= bandeira(@lang) %> <%= String.upcase(@lang) %></span>
+    <h1><%= @saudacao %>, <%= format_name(@name) %>!</h1>
+    <div class="saudacao-emoji">👋</div>
+
+    <nav class="saudacao-idiomas">
+      <.link href={~p"/saudacao/pt/#{@name}"} class={@lang == "pt" && "ativo"}>Português</.link>
+      <.link href={~p"/saudacao/en/#{@name}"} class={@lang == "en" && "ativo"}>English</.link>
+    </nav>
+  </div>
+</div>
