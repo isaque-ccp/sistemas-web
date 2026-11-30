@@ -1,0 +1,19 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold">Listing Videos</h1>
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Vídeo</th>
+        <th>URL</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr :for={video <- @videos}>
+        <td><.video video={video} /></td>
+        <td><a href={video.url} target="_blank" class="link">{video.url}</a></td>
+        <td><.link navigate={~p"/videos/#{video.id}"} class="link link-primary">View</.link></td>
+      </tr>
+    </tbody>
+  </table>
+</Layouts.app>

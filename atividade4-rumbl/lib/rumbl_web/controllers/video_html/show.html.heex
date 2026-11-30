@@ -1,0 +1,6 @@
+<Layouts.app flash={@flash}>
+  <h1 class="text-2xl font-bold">Showing Video</h1>
+  <p><.video video={@video} /></p>
+  <p>URL: <a href={@video.url} target="_blank" class="link link-primary">{@video.url}</a></p>
+  <p><.link navigate={~p"/videos"} class="link link-primary">Back</.link></p>
+</Layouts.app>
