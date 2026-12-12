@@ -1,0 +1,14 @@
+<Layouts.app flash={@flash} current_user={@current_user}>
+  <h1>Log in</h1>
+  <.form :let={f} for={%{}} as={:session} action={~p"/sessions"}>
+    <.input field={f[:username]} type="text" label="Username" autocomplete="username" required />
+    <.input
+      field={f[:password]}
+      type="password"
+      label="Password"
+      autocomplete="current-password"
+      required
+    />
+    <button type="submit">Log in</button>
+  </.form>
+</Layouts.app>

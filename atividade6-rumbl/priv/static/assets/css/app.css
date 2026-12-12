@@ -1,0 +1,27 @@
+.site-header, .site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.site-header {
+  justify-content: space-between;
+  padding: 1rem 5vw;
+  border-bottom: 1px solid #888;
+}
+.content { max-width: 40rem; margin: 3rem auto; padding: 0 1rem; }
+.content h1 { font-size: 1.75rem; margin-bottom: 1rem; }
+.content form { display: grid; gap: 0.75rem; }
+button { border: 1px solid #888; border-radius: 0.4rem; padding: 0.4rem 0.8rem; }
+a { text-decoration: underline; }
+[role=alert] { color: #b42318; }
+body { margin: 0; color: #171717; font: 1rem/1.5 system-ui, sans-serif; }
+.content input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #888;
+  border-radius: 0.4rem;
+  padding: 0.5rem;
+}
+.content .input-error, .content .text-error { color: #b42318; }

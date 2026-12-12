@@ -1,0 +1,8 @@
+<Layouts.app flash={@flash} current_user={@current_user}>
+  <h1>Listing Users</h1>
+  <ul>
+    <li :for={user <- @users}>
+      <.link href={~p"/users/#{user.id}"}>{user.name}</.link> (@{user.username})
+    </li>
+  </ul>
+</Layouts.app>

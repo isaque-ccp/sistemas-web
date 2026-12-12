@@ -1,0 +1,7 @@
+<Layouts.app flash={@flash} current_user={@current_user}>
+  <h1>{@user.name}</h1>
+  <p>Username: {@user.username}</p>
+  <.link :if={@user.id == @current_user.id} href={~p"/users/#{@user.id}/edit"}>
+    Edit profile
+  </.link>
+</Layouts.app>
