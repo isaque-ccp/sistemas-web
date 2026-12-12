@@ -31,8 +31,4 @@ defmodule RumblWeb.Router do
     delete "/sessions", SessionController, :delete
   end
 
-  # Other scopes may use custom stacks.
-  # scope "/api", RumblWeb do
-  #   pipe_through :api
-  # end
 end
